@@ -128,5 +128,4 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 
 For questions, feedback, or collaboration opportunities, please reach out:
 
-*   **Maintainer:** Muhammad Sufiyan
-*   **GitHub:** [Muhammad-Sufyan-SBR](https://github.com/Muhammad-Sufyan-SBR)
+*   **Maintainer:**]Rimsha Habib
